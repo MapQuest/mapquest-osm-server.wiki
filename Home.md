@@ -1,7 +1,7 @@
-# About
+## About
 
-This is an experimental map data server from the [Open Street
-Map][osm] project.
+This is an experimental API server for [Open Street Map][osm] map
+data.
 
 - The server supports most of the read operations on map data defined by
   [version 0.6][osmapi] of the OSM API (see [[SupportedRequests]] for the
@@ -9,6 +9,7 @@ Map][osm] project.
 - For its data store, the server currently uses [Membase][membase], a
   scalable distributed key/value store.  Support for other scalable
   key/value stores should be easy to add.
+- The server has been designed to be easy to scale out horizontally.
 
 ## Further Reading
 
@@ -20,10 +21,16 @@ Map][osm] project.
  </thead>
  <tbody>
    <tr>
-    <td>[[Architecture]]</td><td>Overview of the architecture.</td>
+    <td>[[Overview]]</td><td>An overview of the implementation.</td>
    </tr>
    <tr>
-    <td>[[SupportedRequests]]</td><td>List of supported HTTP requests</td>
+    <td>[[DeploymentInstructions]]</td><td>How to deploy the server.</td>
+   </tr>
+   <tr>
+    <td>[[Roadmap]]</td><td>The steps going forward.</td>
+   </tr>
+   <tr>
+    <td>[[SupportedRequests]]</td><td>The list of supported HTTP requests.</td>
    </tr>
  </tbody>
 </table>
