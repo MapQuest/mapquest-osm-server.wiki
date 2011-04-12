@@ -1,6 +1,6 @@
 ## Supported HTTP requests
 
-This server currently supports the following requests:
+This server currently supports the following subset of the [OSM v0.6 API](http://wiki.openstreetmap.org/wiki/API_v0.6).
 
 <table width="100%" border=0>
  <thead>
