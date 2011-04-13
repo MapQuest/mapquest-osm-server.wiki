@@ -11,11 +11,11 @@ This page lists the planned evolution of the server.
   using the [API][osmapi].
 * Supported data store: [Membase][].
 
-## Version 1.0
+## Version 0.7
 
 * Performance bottlenecks have been identified and addressed.
 * Full [Planet dumps][fullosmplanet] dumps are supported, along with
-  retrieval of history and previous versions of elements.
+  retrieval of history and previous versions of elements (tickets [#14][issue14] and [#4][issue4]).
 * The "front-end" is fully asynchronous ([#2][issue2]).
 * System tests have been added.
 * Wiki and internal documentation is complete and upto-date.
@@ -25,7 +25,9 @@ This page lists the planned evolution of the server.
 
   [fullosmplanet]: http://wiki.openstreetmap.org/wiki/Planet.osm/full "Full OSM Planet"
   [issue2]: https://github.com/MapQuest/mapquest-osm-server/issues/2
+  [issue4]: https://github.com/MapQuest/mapquest-osm-server/issues/4
   [issue6]: https://github.com/MapQuest/mapquest-osm-server/issues/6
+  [issue14]: https://github.com/MapQuest/mapquest-osm-server/issues/14
   [membase]: http://www.membase.org/ "Membase"
   [osmapi]: http://wiki.openstreetmap.org/wiki/API_v0.6 "OSM v0.6 API"
   [osmplanet]: http://wiki.openstreetmap.org/wiki/Planet.osm "OSM Planet"
