@@ -27,6 +27,9 @@ data.
     <td>[[DeploymentInstructions]]</td><td>How to deploy the server.</td>
    </tr>
    <tr>
+    <td>[[ProvisioningInformation]]</td><td>Sizing information for running a server.</td>
+   </tr>
+   <tr>
     <td>[[Roadmap]]</td><td>The steps going forward.</td>
    </tr>
    <tr>
