@@ -3,7 +3,7 @@
 This wiki page contains information about the resource requirements
 needed for running an instance of this server.
 
-Note: A pending issue ([#13][issue13]) is currently preventing the load of a complete
+**Note**: A pending issue ([#13][issue13]) is currently preventing the load of a complete
 [planet][osmplanet].  The data below is therefore for a subset.
 
 ## Membase
@@ -39,8 +39,14 @@ Note: A pending issue ([#13][issue13]) is currently preventing the load of a com
 
 I do not have scaling numbers under load (yet).
 
+## Related Tickets
+
+* Ticket [#9][issue9] tracks efforts to reduce the data storage requirements for map data.
+* Ticket [#13][issue13] tracks efforts to speed up ingestion of a full planet dump.
+
 <!-- References -->
 
+ [issue9]: https://github.com/MapQuest/mapquest-osm-server/issues/9
  [issue13]: https://github.com/MapQuest/mapquest-osm-server/issues/13
  [osmplanet]: http://wiki.openstreetmap.org/wiki/Planet.osm "OSM Planet"
 
