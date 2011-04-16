@@ -42,6 +42,10 @@ The server has three major components.
 Most aspects of the operation of the server is controlled by a
 configuration file, see the file [osm-api-server.cfg][configsrc].
 
+## See Also
+
+* [[DesignMistakes]] -- Alternative designs that were tried, but which did not work out well.
+
 <!-- References -->
 
  [configsrc]: https://github.com/MapQuest/mapquest-osm-server/blob/master/src/python/config/osm-api-server.cfg "Configuration file"
