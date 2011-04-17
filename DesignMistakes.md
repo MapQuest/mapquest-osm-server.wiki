@@ -2,7 +2,7 @@
 
 This page contains information about implementation approaches that were tried but which did not work well.
 
-## Using CouchDB's 'views'
+## CouchDB's 'views' (slow responses)
 
 In an earlier version of this server I had used a [CouchDB][] backend to store map data.   The `/map` API was implemented by using CouchDB's [views][couchdbviews].
 
@@ -15,7 +15,20 @@ The reasons I abandoned this approach were:
     and growing), these high overheads were a concern.
 3.  [CouchDB][] uses HTTP based access; every data store access was thus high overhead.
 
+## Vanilla Membase (high memory overheads)
+
+In the initial design of the server I mapped each node, way and relation one to one to a Membase key.
+While this approach is simple, it does not scale well: [Membase][] as of the current version (v1.6.5),
+has an [overhead of 120 bytes][membasesizing] per key.  Thus we would need 120G of RAM to
+store _just the keys_ for the current OSM data set.
+
+My current design groups keys into "slabs"; this brings down the number of (membase) keys needed
+to manageable levels.   I/O is done in terms of slabs, and a local "cache" with LRU semantics is
+used to reduce the number of I/O requests sent to the Membase server.
+
 <!-- References -->
 
  [couchdb]: http://couchdb.apache.org/ "Apache CouchDB"
  [couchdbviews]: http://wiki.apache.org/couchdb/Introduction_to_CouchDB_views "CouchDB Views"
+ [membase]: http://www.membase.org/ "Membase"
+ [membasesizing]: http://techzone.couchbase.com/wiki/display/membase/Sizing+Guidelines "Sizing Guidelines"
