@@ -24,6 +24,52 @@ The server uses the following software packages:
 1. [Python Memcache][pymemcache], a [Memcache][] interface for [Python][], used to connect to the [Membase][] server, in compatibility mode.
 1. [Py.Test][pytest], a test framework.
 
+### Installation on Ubuntu 10.04 LTS
+
+To install these dependencies on an Ubuntu GNU/Linux v10.04 LTS system, do:
+
+1.  Install [Membase][]:
+    1.  Download the `.deb` file appropriate for your computer architecture
+	from the project's [download page][membasedownload].
+    1.  Install the download `.deb` package using the **dpkg** utility.
+    	For example:
+```shell
+% sudo dpkg -i membase-server-community_x86_1.6.5.3.deb
+```
+	Repeat this on all the machines that you wish to run your
+	[Membase][] cluster on.
+    1.  Using your browser, login to the membase console at
+    	http://*hostname*:8091, and create a default bucket of type
+	'membase' listening on port 11211. If you have multiple machines
+	in your [Membase][] cluster, you would need to login and setup
+	each of these.
+
+    *Note*: By default [Membase][] will listen and accept protocol requests
+    on *all* network interfaces.  On an internet-facing server, you would
+    need to adjust your firewall rules to prevent the world+dog from accessing
+    your membase instance.
+2.  Install pre-packaged binaries:
+```shell
+% sudo apt-get install git-core gcc g++
+% sudo apt-get install python2.6 python2.6-dev python-lxml python-setuptools python-memcache
+```
+3.  Install additional Python libraries and tools
+    1.  Install [Python geohash][pygeohash] using `easy_install`:
+```shell
+% sudo easy_install python-geohash
+```
+    1. Install [Tornado][]:
+```shell
+% git clone https://github.com/facebook/tornado.git
+% cd tornado
+% sudo python setup.py install
+```
+4.  Optional stuff:
+    1.  Install `py.test`, if you wish to run the tests:
+```shell
+% sudo easy_install pytest
+```
+
 ## Setup
 
 The procedure to bring up the server is as follows.
@@ -75,6 +121,7 @@ The procedure to bring up the server is as follows.
  [issue5]: https://github.com/MapQuest/mapquest-osm-server/issues/5 "Issue 5"
  [lxml]: http://lxml.de/ "XML Processing Library"
  [Membase]: http://www.membase.org/ "Membase"
+ [membasedownload]: http://www.couchbase.com/downloads/membase-server/community
  [memcache]: http://memcached.org/ "Memcache"
  [osmplanet]: http://wiki.openstreetmap.org/wiki/Planet.osm "OSM Planet"
  [pygeohash]: http://pypi.python.org/pypi/python-geohash "Geohashing library"
