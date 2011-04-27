@@ -45,6 +45,7 @@ configuration file, see the file [osm-api-server.cfg][configsrc].
 ## See Also
 
 * [[DesignMistakes]] -- Alternative designs that were tried, but which did not work out well.
+* [[Improvements]] -- Near term improvements to the design.
 
 <!-- References -->
 
