@@ -18,6 +18,7 @@ The server uses the following software packages:
 1. [Tornado][], a [Python][] web server framework, for the front-end.
 1. [lxml][], a [Python][] XML parsing library, used by both the
    front-end and the ingestion tool.
+1. The [cjson][] JSON en/decoder module 
 1. [Membase][], a scalable, distributed key/value store, used as the
    data store.
 1. [Python Geohash][pygeohash], a geohashing library.
@@ -129,3 +130,4 @@ The procedure to bring up the server is as follows.
  [pytest]: http://www.pytest.org/ "Py.Test"
  [Python]: http://www.python.org/ "The Python Programming Language"
  [Tornado]: http://www.tornadoweb.org/ "The Tornado Web Server"
+ [cjson]: http://pypi.python.org/pypi/python-cjson "The cjson JSON en/decoder library" 
