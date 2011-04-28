@@ -18,7 +18,7 @@ The server uses the following software packages:
 1. [Tornado][], a [Python][] web server framework, for the front-end.
 1. [lxml][], a [Python][] XML parsing library, used by both the
    front-end and the ingestion tool.
-1. The [cjson][] JSON en/decoder module 
+1. The [cjson][] JSON (en|de)coder module 
 1. [Membase][], a scalable, distributed key/value store, used as the
    data store.
 1. [Python Geohash][pygeohash], a geohashing library.
@@ -52,7 +52,7 @@ To install these dependencies on an Ubuntu GNU/Linux v10.04 LTS system, do:
 2.  Install pre-packaged binaries:
 ```shell
 % sudo apt-get install git-core gcc g++
-% sudo apt-get install python2.6 python2.6-dev python-lxml python-setuptools python-memcache
+% sudo apt-get install python2.6 python2.6-dev python-lxml python-setuptools python-memcache python-cjson
 ```
 3.  Install additional Python libraries and tools
     1.  Install [Python geohash][pygeohash] using `easy_install`:
